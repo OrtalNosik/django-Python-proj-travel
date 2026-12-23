@@ -10,6 +10,7 @@ from .classes import IncomeMetric, Order
 from .forms import PassengerInfoForm, UserForm
 from .models import Flight,Seat,Passenger,Credit
 from django.db.models import Max 
+from django.conf import settings
 from django.core.mail import send_mail
 from django.core.mail import EmailMessage, EmailMultiAlternatives
 import socket
@@ -480,7 +481,7 @@ def delete_flight(request,flight_id):
         subject = 'Flight Cancel!'
         body = 'Hi, sorry for the inconvenient, The flight you have orderd has been canceled.'
         to = mails
-        from_email = 'skyairlineadm@hotmail.com'
+        from_email = settings.EMAIL_HOST_USER
 
         email = EmailMessage(subject, body, to=to, from_email=from_email)
         try:

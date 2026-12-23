@@ -21,8 +21,7 @@ Execute the command `python manage.py runserver` in your terminal.
 Visit [http://127.0.0.1:8000/](http://127.0.0.1:8000/) in your web browser.
 
 **Admin User Login:**
-- Username: admin
-- Password: 123456
+- Create your own admin with `python manage.py createsuperuser`
   
 # Screens UI
 ![image](https://github.com/OrtalNosik/django-Python-proj-travel/assets/93153515/ff442056-cb2c-4374-84cd-38095cf552ef)
